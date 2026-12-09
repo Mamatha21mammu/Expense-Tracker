@@ -1,0 +1,130 @@
+.root {
+       -fx-background-color: #2B2D42;
+       -fx-font-family: "Roboto Medium", "Segoe UI", "Verdana", sans-serif;
+   }
+
+   /* Headings and Section Titles */
+   .title-label {
+       -fx-font-family: "Segoe UI";
+       -fx-text-fill: #ECECEC;
+       -fx-font-size: 36px;
+       -fx-font-weight: bold;
+       -fx-alignment: center;
+   }
+
+   .welcome-label {
+       -fx-font-family: "Segoe UI";
+       -fx-text-fill: #ECECEC;
+       -fx-font-size: 24px;
+       -fx-font-weight: bold;
+       -fx-alignment: center;
+   }
+
+   /* Navigation Bar */
+   .nav-bar {
+       -fx-padding: 20;
+       -fx-spacing: 20;
+       -fx-alignment: center;
+   }
+
+   /* Buttons */
+   .primary-button, .nav-button {
+       -fx-background-color: #206dc5;
+       -fx-text-fill: white;
+       -fx-font-size: 16px;
+       -fx-font-weight: 600;
+       -fx-padding: 10 20;
+       -fx-background-radius: 8;
+       -fx-cursor: hand;
+   }
+   .primary-button:hover, .nav-button:hover {
+       -fx-background-color: #1b5ca6;
+   }
+
+   .danger-button, .logout-button {
+       -fx-background-color: #cc0000;
+       -fx-text-fill: white;
+       -fx-font-size: 16px;
+       -fx-font-weight: 600;
+       -fx-padding: 10 20;
+       -fx-background-radius: 8;
+       -fx-cursor: hand;
+   }
+   .danger-button:hover, .logout-button:hover {
+       -fx-background-color: #b30000;
+   }
+
+   .action-button {
+       -fx-background-color: #27ae60;
+       -fx-text-fill: white;
+       -fx-font-size: 16px;
+       -fx-font-weight: semi-bold;
+       -fx-padding: 10 20;
+       -fx-background-radius: 8;
+       -fx-cursor: hand;
+   }
+   .action-button:hover {
+       -fx-background-color: #219653;
+   }
+   .action-button:pressed {
+       -fx-background-color: #1e8449;
+   }
+
+   /* Input Fields */
+   .input-field {
+       -fx-pref-width: 320px;
+       -fx-pref-height: 40px;
+       -fx-font-size: 18px;
+       -fx-background-radius: 6;
+       -fx-background-color: #3E4056;
+       -fx-text-fill: #ECECEC;
+   }
+
+   /* TableView */
+   .table-view {
+       -fx-background-color: #3E4056;
+       -fx-text-fill: #ECECEC;
+       -fx-font-size: 14px;
+   }
+   .table-view .column-header {
+       -fx-background-color: #206dc5;
+       -fx-text-fill: white;
+   }
+
+   /* Dashboard Summary Labels */
+   .summary-label {
+       -fx-text-fill: #CCCCCC;
+       -fx-font-size: 18px;
+   }
+
+   .summary-value {
+       -fx-text-fill: #00FFAB;
+       -fx-font-size: 20px;
+       -fx-font-weight: bold;
+   }
+
+   /* Dashboard Activity */
+   .activity-label {
+       -fx-text-fill: #FFFFFF;
+       -fx-font-size: 16px;
+       -fx-padding: 8 0;
+   }
+
+   /* Alerts and Error Messages */
+   .error-label {
+       -fx-text-fill: #FF0000;
+       -fx-font-size: 16px;
+       -fx-alignment: center;
+   }
+
+.alert-label {
+    -fx-text-fill: #FFA500;
+    -fx-font-size: 16px;
+    -fx-alignment: center;
+    -fx-padding: 10 0;
+}
+   /* General Container Styling */
+   .dashboard, .page {
+       -fx-padding: 30;
+   }
+

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox fx:id="root"
+      alignment="CENTER"
+      spacing="30"
+      minWidth="800.0"
+      minHeight="600.0"
+      styleClass="page"
+      stylesheets="@styles.css"
+      xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.bengregory.expensetracker.controller.AddBudgetController">
+
+    <!-- Title -->
+    <Label text="Manage your Budgets" styleClass="title-label"/>
+
+    <!-- Form for adding budget -->
+    <GridPane fx:id="budgetForm" hgap="15" vgap="15" alignment="CENTER">
+        <Label text="Amount:" styleClass="summary-label" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+        <TextField fx:id="amountField" styleClass="input-field" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+
+        <Label text="Category:" styleClass="summary-label" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+        <ComboBox fx:id="categoryComboBox" promptText="Select Category" styleClass="input-field"
+                  GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+
+        <Label text="Period (e.g., Monthly):" styleClass="summary-label" GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+        <ComboBox fx:id="periodComboBox" promptText="WEEKLY / MONTHLY" styleClass="input-field"
+                  GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+
+        <HBox spacing="10" GridPane.columnIndex="1" GridPane.rowIndex="3">
+            <Button fx:id="addBudgetButton" text="Add Budget" onAction="#handleAddBudget" styleClass="action-button"/>
+            <Button fx:id="clearButton" text="Clear Form" onAction="#handleClearForm" styleClass="action-button"/>
+        </HBox>
+    </GridPane>
+
+    <!-- Table for viewing budgets -->
+    <TableView fx:id="budgetTable" styleClass="table-view">
+        <columns>
+            <TableColumn fx:id="idColumn" text="ID" prefWidth="90"/>
+            <TableColumn fx:id="amountColumn" text="Amount" prefWidth="160"/>
+            <TableColumn fx:id="categoryColumn" text="Category" prefWidth="160"/>
+            <TableColumn fx:id="periodColumn" text="Period" prefWidth="160"/>
+            <TableColumn fx:id="actionColumn" text="Actions" prefWidth="170"/>
+        </columns>
+    </TableView>
+
+    <!-- Back button -->
+    <Button fx:id="backButton" text="Back to Dashboard" onAction="#handleBackToDashboard"
+            styleClass="nav-button"/>
+
+    <Label fx:id="errorLabel" text="" styleClass="error-label"/>
+</VBox>
